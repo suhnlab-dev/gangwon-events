@@ -98,7 +98,7 @@ jobs:
           area = call("/areaBasedList2", {
               "numOfRows":"1000",
               "pageNo":"1",
-              "areaCode":"32",
+              "lDongRegnCd":"51",
               "contentTypeId":"15",
               "arrange":"Q"
           })
