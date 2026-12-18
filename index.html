@@ -12,9 +12,9 @@ main{max-width:1100px;margin:auto;padding:24px 20px 90px}.hero{padding:20px 0 10
 .section{margin-top:25px}.headrow{display:flex;justify-content:space-between;align-items:center;margin-bottom:12px}.headrow h2{font-size:20px;margin:0}.muted{color:var(--muted);font-size:13px}
 .tabs,.chips{display:flex;gap:8px;overflow:auto;padding-bottom:4px}.tab,.chip{white-space:nowrap;border:1px solid var(--line);background:#fff;border-radius:999px;padding:9px 14px;cursor:pointer}.tab.active,.chip.active{background:var(--accent);border-color:var(--accent);color:#fff;font-weight:700}
 .filters{display:flex;gap:8px;flex-wrap:wrap;margin:13px 0 16px}.filters select{border:1px solid var(--line);background:#fff;border-radius:10px;padding:9px 12px;max-width:180px}.free{display:flex;align-items:center;gap:7px;border:1px solid var(--line);background:#fff;border-radius:10px;padding:8px 12px;font-size:14px}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:.15s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px #0000000b}.photo{height:165px;background:linear-gradient(135deg,#dce8ff,#eef1f5);display:flex;align-items:center;justify-content:center;font-size:44px}.photo img{width:100%;height:100%;object-fit:cover}.body{padding:15px}.tag{display:inline-block;background:var(--soft);color:var(--accent);font-size:12px;padding:5px 8px;border-radius:7px}.card h3{font-size:17px;line-height:1.4;margin:9px 0 7px}.meta{font-size:13px;color:var(--muted);line-height:1.75}.empty{display:none;background:#fff;border:1px dashed var(--line);border-radius:16px;padding:40px;text-align:center;color:var(--muted)}
-.detail{display:none;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}.back{border:0;background:transparent;padding:15px 18px;cursor:pointer;font-weight:700}.detailphoto{height:320px;background:#e9edf3;display:flex;align-items:center;justify-content:center;font-size:70px}.detailphoto img{width:100%;height:100%;object-fit:cover}.dc{padding:25px}.dc h1{font-size:31px;line-height:1.3;margin:10px 0 20px}.infos{display:grid;grid-template-columns:1fr 1fr;gap:10px}.info{background:#f8f9fb;border-radius:12px;padding:13px}.info b{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.actions{display:flex;gap:9px;margin:18px 0}.action{flex:1;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px;font-weight:700;cursor:pointer}.primary{background:var(--accent);color:#fff;border-color:var(--accent)}.desc{border-top:1px solid var(--line);padding-top:20px;line-height:1.8;color:#4d535b;white-space:pre-line}.source{font-size:12px;color:#888;margin-top:22px}
-nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;z-index:11}nav div{width:min(560px,100%);display:grid;grid-template-columns:repeat(4,1fr)}nav button{border:0;background:transparent;padding:10px;color:#777;font-size:12px}nav b{display:block;font-size:19px;margin-bottom:2px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.card{background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;cursor:pointer;transition:.15s}.card:hover{transform:translateY(-2px);box-shadow:0 8px 24px #0000000b}.photo{height:165px;background:linear-gradient(135deg,#dce8ff,#eef1f5);display:flex;align-items:center;justify-content:center;font-size:44px;position:relative}.photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.favbtn{position:absolute;top:10px;right:10px;z-index:2;width:38px;height:38px;padding:0;border-radius:50%;border:0;background:#ffffffde;color:#e5486e;font-size:20px;line-height:1;cursor:pointer;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px #0000001c;transition:.15s}.favbtn:hover{background:#fff;transform:scale(1.08)}.favbtn.on{background:#ffe9ef}.body{padding:15px}.tag{display:inline-block;background:var(--soft);color:var(--accent);font-size:12px;padding:5px 8px;border-radius:7px}.card h3{font-size:17px;line-height:1.4;margin:9px 0 7px}.meta{font-size:13px;color:var(--muted);line-height:1.75}.empty{display:none;background:#fff;border:1px dashed var(--line);border-radius:16px;padding:40px;text-align:center;color:var(--muted)}
+.detail{display:none;background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}.back{border:0;background:transparent;padding:15px 18px;cursor:pointer;font-weight:700}.detailphoto{height:320px;background:#e9edf3;display:flex;align-items:center;justify-content:center;font-size:70px}.detailphoto img{width:100%;height:100%;object-fit:cover}.dc{padding:25px}.dc h1{font-size:31px;line-height:1.3;margin:10px 0 20px}.infos{display:grid;grid-template-columns:1fr 1fr;gap:10px}.info{background:#f8f9fb;border-radius:12px;padding:13px}.info b{display:block;font-size:12px;color:var(--muted);margin-bottom:5px}.actions{display:flex;gap:9px;margin:18px 0}.action{flex:1;border:1px solid var(--line);background:#fff;border-radius:12px;padding:12px;font-weight:700;cursor:pointer}.primary{background:var(--accent);color:#fff;border-color:var(--accent)}.action.fav-on{background:#ffeef2;border-color:#f2adbf;color:#d93a63}.desc{border-top:1px solid var(--line);padding-top:20px;line-height:1.8;color:#4d535b;white-space:pre-line}.source{font-size:12px;color:#888;margin-top:22px}
+nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid var(--line);display:flex;justify-content:center;z-index:11}nav div{width:min(560px,100%);display:grid;grid-template-columns:repeat(3,1fr)}nav button{border:0;background:transparent;padding:10px;color:#777;font-size:12px;cursor:pointer}nav button.on{color:var(--accent);font-weight:700}nav b{display:block;font-size:19px;margin-bottom:2px}
 @media(max-width:720px){.head{padding:14px 16px}.brand small{display:none}main{padding:20px 16px 75px}.grid{grid-template-columns:1fr 1fr}.photo{height:145px}.infos{grid-template-columns:1fr}.detailphoto{height:220px}.dc{padding:20px}.dc h1{font-size:26px}}
 @media(max-width:480px){.grid{grid-template-columns:1fr}.photo{height:170px}.filters select{max-width:none;flex:1}}
 </style>
@@ -23,6 +23,7 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid 
 <header><div class="head"><div class="brand">🏔️ 강원행사 <small>강원도의 축제와 행사</small></div><button class="login" onclick="alert('로그인은 다음 단계에서 연결해요!')">로그인</button></div></header>
 <main>
 <section id="listView">
+<div id="allView">
 <div class="hero"><h1>강원도에서<br>뭐 하지?</h1><p>축제부터 공연·전시까지, 강원도의 행사를 한곳에서 찾아보세요.</p>
 <div class="search"><input id="q" placeholder="행사 이름, 장소, 지역 검색" oninput="render()"><button onclick="render()">검색</button></div></div>
 
@@ -35,7 +36,15 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid 
 <div class="filters">
 <select id="sort" onchange="render()"><option value="date">날짜순</option><option value="name">이름순</option></select>
 <label class="free"><input id="freeOnly" type="checkbox" onchange="render()"> 무료만</label>
+</div></div>
 </div>
+
+<div id="favView" style="display:none">
+<div class="hero"><h1>♥ 내가 찜한 행사</h1><p>마음에 든 행사를 모아 뒀어요. 카드의 하트를 다시 누르면 찜이 해제돼요.</p></div>
+</div>
+
+<div class="section">
+<div class="headrow" id="favHead" style="display:none"><h2>♥ 찜한 행사</h2><span class="muted" id="favCount"></span></div>
 <div class="grid" id="grid"></div><div class="empty" id="empty">조건에 맞는 행사가 없어요.</div></div>
 </section>
 
@@ -53,15 +62,17 @@ nav{position:fixed;bottom:0;left:0;right:0;background:#fff;border-top:1px solid 
 <div class="info"><b>☎ 문의</b><span id="dphone"></span></div>
 <div class="info"><b>🕐 운영시간</b><span id="dtime"></span></div>
 </div>
-<div class="actions"><button class="action primary" id="mapBtn">🗺️ 지도 보기</button><button class="action" id="homeBtn">🌐 홈페이지</button><button class="action" onclick="alert('찜 기능은 다음 단계에서 연결해요!')">♡ 찜</button></div>
+<div class="actions"><button class="action primary" id="mapBtn">🗺️ 지도 보기</button><button class="action" id="homeBtn">🌐 홈페이지</button><button class="action" id="favBtn" onclick="toggleFavCurrent()" aria-pressed="false">♡ 찜</button></div>
 <div class="desc" id="ddesc"></div><div class="source" id="dsource"></div>
 </div></section>
 </main>
-<nav><div><button onclick="showList()"><b>🏠</b>홈</button><button onclick="showList()"><b>📅</b>행사</button><button onclick="alert('찜 기능은 다음 단계!')"><b>♡</b>찜</button><button onclick="alert('내정보는 다음 단계!')"><b>👤</b>내정보</button></div></nav>
+<nav><div><button id="navHome" onclick="showList('all')"><b>🏠</b>홈</button><button id="navEvents" onclick="showList('all')"><b>📅</b>행사</button><button id="navFav" onclick="showList('favorites')"><b>♡</b>찜</button></div></nav>
 
 <script>
-let data=[],current=null;
+let data=[],current=null,currentIndex=-1,view='all';
 let filters={period:'all',region:'전체',type:'전체'};
+const FAV_KEY='gangwon_events_favorites';
+let favs=loadFavs();
 const regions=['전체','춘천','원주','강릉','동해','태백','속초','삼척','홍천','횡성','영월','평창','정선','철원','화천','양구','인제','고성','양양'];
 const types=['전체','축제','공연','전시','체험','기타'];
 const today=new Date(); today.setHours(0,0,0,0);
@@ -102,12 +113,56 @@ function init(){
  ].map(x=>`<button class="tab ${filters.period===x[0]?'active':''}" onclick="setPeriod('${x[0]}')">${x[1]}</button>`).join('');
  document.getElementById('regions').innerHTML=regions.map(r=>`<button class="chip ${filters.region===r?'active':''}" onclick="setRegion('${r}')">${r}</button>`).join('');
  document.getElementById('types').innerHTML=types.map(t=>`<button class="chip ${filters.type===t?'active':''}" onclick="setType('${t}')">${t}</button>`).join('');
+ updateNav();
  render()
 }
 function setPeriod(x){filters.period=x;init()}
 function setRegion(x){filters.region=x;init()}
 function setType(x){filters.type=x;init()}
+function loadFavs(){
+ try{const v=JSON.parse(localStorage.getItem(FAV_KEY)||'[]');return Array.isArray(v)?v.map(String):[]}catch(e){return []}
+}
+function saveFavs(){try{localStorage.setItem(FAV_KEY,JSON.stringify(favs))}catch(e){}}
+function favKey(e){return String(e.contentId||((e.name||'')+'|'+(e.startDate||'')+'|'+(e.addr||'')))}
+function isFav(id){return favs.includes(id)}
+function toggleFav(id){
+ const i=favs.indexOf(id);
+ if(i>=0)favs.splice(i,1);else favs.push(id);
+ saveFavs();
+ updateFavBtn();
+ render();
+}
+function toggleFavAt(i){const e=data[i];if(e)toggleFav(favKey(e))}
+function toggleFavCurrent(){if(currentIndex>=0&&data[currentIndex])toggleFav(favKey(data[currentIndex]))}
+function updateFavBtn(){
+ const b=document.getElementById('favBtn');if(!b||!current)return;
+ const f=isFav(favKey(current));
+ b.classList.toggle('fav-on',f);
+ b.textContent=f?'♥ 찜됨':'♡ 찜';
+ b.setAttribute('aria-pressed',f?'true':'false');
+}
+function updateNav(){
+ document.getElementById('navHome').classList.toggle('on',view==='all');
+ document.getElementById('navEvents').classList.toggle('on',view==='all');
+ document.getElementById('navFav').classList.toggle('on',view==='favorites');
+}
+function cardHTML(e){
+ const i=data.indexOf(e),type=inferType(e),region=cleanRegion(e),fav=isFav(favKey(e));
+ return `<article class="card" onclick="openDetail(${i})"><div class="photo"><span>🎉</span>${e.img?`<img src="${esc(e.img)}" loading="lazy" onerror="this.remove()">`:''}<button class="favbtn ${fav?'on':''}" aria-label="${fav?'찜 해제':'찜하기'}" aria-pressed="${fav}" title="${fav?'찜 해제':'찜하기'}" onclick="event.stopPropagation();toggleFavAt(${i})">${fav?'♥':'♡'}</button></div><div class="body"><span class="tag">${esc(type)} · ${esc(region)}</span><h3>${esc(e.name||'이름 없음')}</h3><div class="meta">📅 ${esc(e.date||'기간 정보 없음')}<br>📍 ${esc(e.place||e.addr||'장소 정보 없음')}<br>💰 ${esc(e.price||'정보 없음')}</div></div></article>`
+}
 function render(){
+ const all=document.getElementById('allView'),favBox=document.getElementById('favView'),favHead=document.getElementById('favHead'),empty=document.getElementById('empty'),grid=document.getElementById('grid');
+ if(view==='favorites'){
+   all.style.display='none';favBox.style.display='block';favHead.style.display='flex';
+   const list=data.filter(e=>isFav(favKey(e)));
+   list.sort((a,b)=>String(a.startDate||'').localeCompare(String(b.startDate||'')));
+   document.getElementById('favCount').textContent=list.length+'개';
+   empty.textContent='아직 찜한 행사가 없어요. 마음에 드는 행사에 ♡를 눌러 저장해 보세요.';
+   empty.style.display=list.length?'none':'block';
+   grid.innerHTML=list.map(cardHTML).join('');
+   return;
+ }
+ all.style.display='block';favBox.style.display='none';favHead.style.display='none';
  const q=document.getElementById('q').value.trim().toLowerCase(),free=document.getElementById('freeOnly').checked,sort=document.getElementById('sort').value;
  let list=data.filter(e=>{
    const type=inferType(e),region=cleanRegion(e);
@@ -115,14 +170,12 @@ function render(){
  });
  list.sort((a,b)=>sort==='name'?String(a.name).localeCompare(String(b.name),'ko'):String(a.startDate||'').localeCompare(String(b.startDate||'')));
  document.getElementById('count').textContent=list.length+'개';
- document.getElementById('empty').style.display=list.length?'none':'block';
- document.getElementById('grid').innerHTML=list.map(e=>{
-   const i=data.indexOf(e),type=inferType(e),region=cleanRegion(e);
-   return `<article class="card" onclick="openDetail(${i})"><div class="photo">${e.img?`<img src="${esc(e.img)}" loading="lazy" onerror="this.parentNode.innerHTML='🎉'">`:'🎉'}</div><div class="body"><span class="tag">${esc(type)} · ${esc(region)}</span><h3>${esc(e.name||'이름 없음')}</h3><div class="meta">📅 ${esc(e.date||'기간 정보 없음')}<br>📍 ${esc(e.place||e.addr||'장소 정보 없음')}<br>💰 ${esc(e.price||'정보 없음')}</div></div></article>`
- }).join('')
+ empty.textContent='조건에 맞는 행사가 없어요.';
+ empty.style.display=list.length?'none':'block';
+ grid.innerHTML=list.map(cardHTML).join('');
 }
 function openDetail(i){
- current=data[i];const type=inferType(current),region=cleanRegion(current);
+ currentIndex=i;current=data[i];const type=inferType(current),region=cleanRegion(current);
  document.getElementById('listView').style.display='none';document.getElementById('detailView').style.display='block';
  const p=document.getElementById('dphoto');p.innerHTML=current.img?`<img src="${esc(current.img)}">`:'🎉';
  document.getElementById('dtag').textContent=type+' · '+region;
@@ -139,9 +192,14 @@ function openDetail(i){
  const home=current.homepage||current.home||'';
  document.getElementById('homeBtn').style.display=home?'block':'none';
  document.getElementById('homeBtn').onclick=()=>window.open(home,'_blank');
+ updateFavBtn();
  scrollTo(0,0)
 }
-function showList(){document.getElementById('detailView').style.display='none';document.getElementById('listView').style.display='block';scrollTo(0,0)}
+function showList(v){
+ if(v)view=v;
+ document.getElementById('detailView').style.display='none';document.getElementById('listView').style.display='block';
+ updateNav();render();scrollTo(0,0)
+}
 function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 </script>
 </body>
