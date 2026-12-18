@@ -89,7 +89,7 @@ jobs:
           festival = call("/searchFestival2", {
               "numOfRows":"1000",
               "pageNo":"1",
-              "areaCode":"32",
+              "lDongRegnCd":"51",
               "eventStartDate":min_date,
               "eventEndDate":max_date
           })
