@@ -217,10 +217,15 @@ function copyText(text){
    try{document.execCommand('copy')?res():rej(new Error('copy failed'))}catch(e){rej(e)}finally{document.body.removeChild(ta)}
  });
 }
+function canNativeShare(){
+ const ua=navigator.userAgent||'';
+ const mobile=/Android|iPhone|iPad|iPod|Mobile/i.test(ua)||(navigator.maxTouchPoints>1&&/Macintosh/i.test(ua));
+ return !!(navigator.share&&mobile);
+}
 function shareOrCopy(title,text,url,copyVal){
  const fail=()=>toast('링크를 복사하지 못했어요. 주소창의 주소를 복사해 주세요.');
  const copy=()=>copyText(copyVal||url).then(()=>toast('링크가 복사되었어요!')).catch(fail);
- if(navigator.share){
+ if(canNativeShare()){
    navigator.share({title,text,url}).catch(err=>{if(err&&err.name==='AbortError')return;copy()});
    return;
  }
