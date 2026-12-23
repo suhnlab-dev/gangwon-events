@@ -1,20 +1,5 @@
 [
   {
-    "name": "대관령눈꽃축제",
-    "region": "평창",
-    "type": "축제",
-    "startDate": "20260213",
-    "endDate": "20260222",
-    "date": "2026.02.13 ~ 2026.02.22",
-    "place": "",
-    "addr": "강원특별자치도 평창군 대관령로 135-9",
-    "price": "",
-    "img": "https://tong.visitkorea.or.kr/cms/resource/89/3588789_image2_1.JPG",
-    "desc": "",
-    "phone": "033-335-3995",
-    "contentId": "391883"
-  },
-  {
     "name": "양양 낙산해변 달빛 모닥불축제",
     "region": "양양",
     "type": "축제",
@@ -1110,6 +1095,21 @@
     "contentId": "386053"
   },
   {
+    "name": "홍천강 꽁꽁축제",
+    "region": "홍천",
+    "type": "축제",
+    "startDate": "20270108",
+    "endDate": "20270124",
+    "date": "2027.01.08 ~ 2027.01.24",
+    "place": "",
+    "addr": "강원특별자치도 홍천군 홍천읍 갈마곡리",
+    "price": "",
+    "img": "https://tong.visitkorea.or.kr/cms/resource/55/4289155_image2_1.jpg",
+    "desc": "",
+    "phone": "033-439-5800",
+    "contentId": "1769697"
+  },
+  {
     "name": "얼음나라화천 산천어축제",
     "region": "화천",
     "type": "축제",
@@ -1138,5 +1138,20 @@
     "desc": "",
     "phone": "033-455-7072",
     "contentId": "1882134"
+  },
+  {
+    "name": "대관령눈꽃축제",
+    "region": "평창",
+    "type": "축제",
+    "startDate": "20270129",
+    "endDate": "20270209",
+    "date": "2027.01.29 ~ 2027.02.09",
+    "place": "",
+    "addr": "강원특별자치도 평창군 대관령로 135-9",
+    "price": "",
+    "img": "https://tong.visitkorea.or.kr/cms/resource/74/4289074_image2_1.jpg",
+    "desc": "",
+    "phone": "033-335-3995",
+    "contentId": "391883"
   }
 ]
